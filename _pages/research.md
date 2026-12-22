@@ -24,7 +24,7 @@ social: false  # includes social icons at the bottom of the page
 ### Working Papers
 
 <br />
-[<b>Breaking Bad Sorting</b>](../research/BBS.pdf), 2026. <br>
+[<b>Breaking Bad Sorting</b>](../papers/BBS.pdf), 2026. <br>
 with Han Ng, and Jia Xiang
 * <b>Abstract:</b> We study how consumer sorting shapes outcome differences across experts and its implications for expert-targeted policies. Using employer-sponsored insurance claims on opioid prescribing for chronic pain, we show that patient sorting is a key driver of prescribing differences across physicians and largely reflects preferences non-concordant with CDC guidelines. We estimate an equilibrium model of how patients choose physicians and how physicians prescribe. Counterfactuals show patient re-sorting to similar physicians attenuates the effects of excluding top prescribers. Prescriber-targeted policies that break only ``bad" sorting, non-concordant with guidelines or medical consensus, reduce prescribing more than exclusion, with little additional loss of visits.
 
